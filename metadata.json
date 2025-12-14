@@ -1,0 +1,5 @@
+{
+  "name": "AdGenius Banner Creator",
+  "description": "Generate high-quality, professional banner ads in standard sizes using Gemini 3 Pro with advanced image generation capabilities.",
+  "requestFramePermissions": []
+}
